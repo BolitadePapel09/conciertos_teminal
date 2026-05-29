@@ -1,0 +1,5 @@
+2026-05-28 22:41:01 | INFO | package: mysql.connector.plugins
+2026-05-28 22:41:01 | INFO | plugin_name: mysql_native_password
+2026-05-28 22:41:01 | INFO | AUTHENTICATION_PLUGIN_CLASS: MySQLNativePasswordAuthPlugin
+2026-05-28 22:41:01 | INFO | SISTEMA → Inicio de sesión
+2026-05-28 22:41:45 | INFO | SISTEMA → Cierre de sesión
